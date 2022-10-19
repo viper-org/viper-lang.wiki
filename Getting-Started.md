@@ -15,9 +15,6 @@ make all
 ```
 <br>
 
-## Examples
-Check out some examples [here](example.vpr)!<br>
-More examples will be added in future
 
 ---
 
