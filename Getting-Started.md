@@ -15,11 +15,11 @@ make all
 ```
 <br>
 
-### Note
-If the build is taking a long time, you can use make's `-j` flag to speed up the build
-
----
-
 ## Examples
 Check out some examples [here](example.vpr)!<br>
 More examples will be added in future
+
+---
+
+### Note
+If the build is taking a long time, you can use make's `-j` flag to speed up the build
