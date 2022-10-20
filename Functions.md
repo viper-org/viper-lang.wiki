@@ -1,7 +1,7 @@
 ### <span title="DefineFunc">Defining function</span>
 ```
 declartion type  name               code
-let        int32 NameOfVariable() = {
+let        int32 FunctionName() = {
   return 0;
 }
 ```
