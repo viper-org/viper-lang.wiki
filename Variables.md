@@ -12,4 +12,4 @@ Note: Make sure not to include the ```()``` after the variable name as this will
 To use a variable, simply type the name of the variable:
 ```myVariable```
 
-This will return the value of the variable or, will allow you to change the value of the variable if used as the left hand side of an `=` operation.
+This will return the value of the variable or, will allow you to change the value of the variable if used as the left hand side of [an `=` operation](https://github.com/viper-org/viper-lang/wiki/Operators#special-operators).
