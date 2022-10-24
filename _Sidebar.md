@@ -4,3 +4,4 @@
   * [Functions](https://github.com/viper-org/viper-lang/wiki/Functions)
   * [Variables](https://github.com/viper-org/viper-lang/wiki/Variables)
   * [Comments](https://github.com/viper-org/viper-lang/wiki/Comments)
+  * [Types](https://github.com/viper-org/viper-lang/wiki/Types)
