@@ -1,15 +1,15 @@
 # Installation
-A brief guide on how to install viper on your operating system!<br><br>
-## Dependecies required
+A brief guide on how to install the viper compiler<br><br>
+## Dependencies required
 * Any g++ version with c++17
 * Make
 
 ## Installing
-1. Clone the github repository<br>
+1. Clone the GitHub repository<br>
 ```
 git clone https://github.com/viper-org/viper-lang
 ```
-2. Build the compiler for Viper<br>
+2. Build the Viper compiler by running<br>
 ```
 make all
 ```
@@ -19,4 +19,4 @@ make all
 ---
 
 ### Note
-If the build is taking a long time, you can use make's `-j` flag to speed up the build
+If the build is taking a long time, you can use make's `-j` flag to speed up the build. It is reccomended to use `-j{Number of threads on your system + 2}` for the fastest build.
