@@ -1,6 +1,7 @@
 ## Features
 ### Types
 * [Integral](https://github.com/viper-org/viper-lang/wiki/Types#integral-types)
+* [Pointer](https://github.com/viper-org/viper-lang/wiki/Types#pointer-types)
 * [Void](https://github.com/viper-org/viper-lang/wiki/Types#void-types)
 ### Functions
 * [Defining](https://github.com/viper-org/viper-lang/wiki/Functions#defining-functions)<br>
