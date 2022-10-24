@@ -2,9 +2,9 @@
 To declare a function, you must specify the type, name and initialization value of the function.
 
 The initialization value may be:
-* A compound statement: `let int32 main() = { return 0; }
-* A single line return statement: `let int32 main() = return 0;
-* Or a single line value that will be returned: `let int32 main() = 0;
+* A compound statement: ```let int32 main() = { return 0; }```
+* A single line return statement: ```let int32 main() = return 0;```
+* Or a single line value that will be returned: ```let int32 main() = 0;```
 
 Functions must return a value unless they have type `void`, in which case they will assume to return a void value at the end of the function.
 Functions may be declared with parameters, which go inside of the parentheses in the declaration like so:
