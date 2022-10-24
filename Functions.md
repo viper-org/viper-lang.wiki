@@ -1,8 +1,21 @@
-### <span title="DefineFunc">Defining function</span>
+### <span title="DefineFunc">Defining functions</span>
+To declare a function, you must specify the type, name and initialization value of the function.
+
+The initialization value may be:
+* A compound statement: `let int32 main() = { return 0; }
+* A single line return statement: `let int32 main() = return 0;
+* Or a single line value that will be returned: `let int32 main() = 0;
+
+Functions must return a value unless they have type `void`, in which case they will assume to return a void value at the end of the function.
+Functions may be declared with parameters, which go inside of the parentheses in the declaration like so:
 ```
-declartion type  name               code
-let        int32 FunctionName() = {
-  return 0;
-}
-```
-![image](https://user-images.githubusercontent.com/97310758/196816576-2463cc8c-529f-4184-9cc6-34e77971d106.png)
+let int32 Square(int32 num) = {
+    return num * num;
+}```
+Currently, you may have up to 4 parameters for a function.
+### <span title="CallFunc">Calling Functions</span>
+To call a function, simply type the name of the function followed by a set of parentheses containing any arguments you would like to pass to the function:
+* `MyFunc()`
+* `Square(24)`
+
+The arguments you pass to the function must match the types of the parameters in the function declaration.
