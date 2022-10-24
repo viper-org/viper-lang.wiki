@@ -1,5 +1,5 @@
 ### <span title="DefineFunc">Defining functions</span>
-To declare a function, you must specify the type, name and initialization value of the function.
+To declare a function, you must specify the [type](https://github.com/viper-org/viper-lang/wiki/Types), name and initialization value of the function.
 
 The initialization value may be:
 * A compound statement: ```let int32 main() = { return 0; }```
