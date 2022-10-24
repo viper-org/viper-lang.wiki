@@ -1,1 +1,1 @@
-## Wiki created by [@solar-mist](https://github.com/solar-mist) and [@Kami](https://github.com/VlxtIykg)
+ Wiki created by [@solar-mist](https://github.com/solar-mist) and [@Kami](https://github.com/VlxtIykg)
