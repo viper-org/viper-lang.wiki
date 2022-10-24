@@ -15,10 +15,19 @@ let int32 Square(int32 num) = {
     return num * num;
 }
 ```
-Currently, you may have up to 4 parameters for a function.
+Currently, functions may have up to 4 parameters.
 ### <span title="CallFunc">Calling Functions</span>
 To call a function, simply type the name of the function followed by a set of parentheses containing any arguments you would like to pass to the function:
 * `MyFunc()`
 * `Square(24)`
 
 The arguments you pass to the function must match the types of the parameters in the function declaration.
+
+### <span title="ImportFunc">Importing Functions</span>
+Functions can be imported from another file in the project, a library or other external source.
+You must specify the name, type and any arguments of the function you are importing:
+```
+import void WriteString(int8* str);
+```
+
+The function can then be called like one defined in the file.
