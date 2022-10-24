@@ -15,7 +15,7 @@ MyFunc(/* age of the user */ input, /* user's name */ name);
 Multi-line comments are used for documentation about a function or to explain something else in detail. For example:
 ```
 /*
-  This function gets the age of the user and their name, the calls MyFunc to process this data.<br>
+  This function gets the age of the user and their name, the calls MyFunc to process this data.
   Then it prints the information returned by MyFunc to the screen.
 */
 let int32 main() = {
