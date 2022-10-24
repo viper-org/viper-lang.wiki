@@ -8,7 +8,7 @@ Installation guide is [@here](), [Getting Started]() will also bring you to the 
 Installation issues? Common issues are [@here](). If what you need help in is not there, submit an ["Issues"](https://github.com/viper-org/viper-lang/issues) request.<br><br>
 
 ## [Features]() <!--Add features page later, bunch of links-->
-* [Functions](https://github.com/viper-org/viper-lang/blob/master/tests/functions_and_returns.vpr)<br> <!--Change to Function page later-->
+* [Functions](https://github.com/viper-org/viper-lang/wiki/Functions)<br> <!--Change to Function page later-->
   1. [Referencing/Calling functions](https://github.com/viper-org/viper-lang/blob/master/tests/calls.vpr)
   2. [Defining function]()
 * [Variables](https://github.com/viper-org/viper-lang/blob/master/tests/variables.vpr)<br> <!--Change to Variable page later--><pre>
