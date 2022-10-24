@@ -14,9 +14,8 @@
 * [Single line comment](https://github.com/viper-org/viper-lang/wiki/Comments#single-line-comments)<br>
 * [Multi-line comment](https://github.com/viper-org/viper-lang/wiki/Comments#multi-lineinline-comments)<br>
 * [Inline commment](https://github.com/viper-org/viper-lang/wiki/Comments#multi-lineinline-comments)<br>
-### WIP
-* [WIP]()<br>
-* [WIP]()<br>
-* [WIP]()<br>
-* [WIP]()<br>
-* [WIP]()<br>
+### Operators
+* [Mathematical](https://github.com/viper-lang/wiki/Operators#mathematical-operators)<br>
+* [Comparison](https://github.com/viper-lang/wiki/Operators#comparison-operators)<br>
+* [Memory](https://github.com/viper-lang/wiki/Operators#memory-operators)<br>
+* [Special](https://github.com/viper-lang/wiki/Operators#special-operators)<br>
