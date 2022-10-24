@@ -1,6 +1,6 @@
 Welcome to the viper-lang wiki!
 
-Viper is a **C** like programming language, managed by [@solar_mist](https://github.com/solar-mist).
+Viper is a **C** like programming language, managed by [@solar-mist](https://github.com/solar-mist).
 
 New to Viper? Check out [Getting Started]().
 
