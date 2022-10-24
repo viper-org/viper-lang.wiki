@@ -1,1 +1,1 @@
-##[Home](https://github.com/viper-org/viper-lang/wiki/Home)
+# [Home](https://github.com/viper-org/viper-lang/wiki/Home)
