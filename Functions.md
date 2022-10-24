@@ -6,7 +6,7 @@ The initialization value may be:
 * A single line return statement: ```let int32 main() = return 0;```
 * Or a single line value that will be returned: ```let int32 main() = 0;```
 
-Functions must return a value unless they have type `void`, in which case they will assume to return a void value at the end of the function.
+Functions must return a value unless they have type [`void`](https://github.com/viper-org/viper-lang/wiki/Types#void-types), in which case they will assume to return a void value at the end of the function.
 Functions may be declared with parameters, which go inside of the parentheses in the declaration like so:
 ```
 let int32 Square(int32 num) = {
