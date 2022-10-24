@@ -1,5 +1,7 @@
 ### <span title="DeclareVar">Declaring variables</span>
-To declare a variable, you must specify the name and type: ```let int32 myVariable = 23;```
+To declare a variable, you must specify the name and [type](https://github.com/viper-org/viper-lang/wiki/Types): ```let int32 myVariable = 23;```
+
+The type of a variable may not be [`void`](https://github.com/viper-org/viper-lang/wiki/Types/void-types) as values are not allowed to have this type.
 
 Unlike a function, the initialization value is not required so you may leave a variable uninitialized until later.
 
