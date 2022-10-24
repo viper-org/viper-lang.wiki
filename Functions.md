@@ -11,7 +11,8 @@ Functions may be declared with parameters, which go inside of the parentheses in
 ```
 let int32 Square(int32 num) = {
     return num * num;
-}```
+}
+```
 Currently, you may have up to 4 parameters for a function.
 ### <span title="CallFunc">Calling Functions</span>
 To call a function, simply type the name of the function followed by a set of parentheses containing any arguments you would like to pass to the function:
