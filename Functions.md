@@ -6,6 +6,8 @@ The initialization value may be:
 * A single line return statement: ```let int32 main() = return 0;```
 * Or a single line value that will be returned: ```let int32 main() = 0;```
 
+A function will automatically create it's own scope, which means that any argument or variable inside the function may only be accessed inside of that function.
+
 Functions must return a value unless they have type [`void`](https://github.com/viper-org/viper-lang/wiki/Types#void-types), in which case they will assume to return a void value at the end of the function.
 Functions may be declared with parameters, which go inside of the parentheses in the declaration like so:
 ```
