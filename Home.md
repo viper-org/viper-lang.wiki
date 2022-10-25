@@ -10,4 +10,7 @@ Installation issues? Common issues are [@here](). If what you need help in is no
 ## [Features](https://github.com/viper-org/viper-lang/wiki/Language-Features)
 
 
+## [Standard Library](https://github.com/viper-org/viper-lang/wiki/Standard-Library)
+
+
 ## Roadmap (WIP)
