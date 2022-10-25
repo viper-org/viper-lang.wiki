@@ -1,10 +1,11 @@
+Operators may be either unary or binary. Unary operators only require a single operand and can either be prefix(the operand comes before the operator) or postfix(the operand comes after the operator). Binary operators require two operands on either side of the operator.
+
 ### <span title="MathOps">Mathematical operators</span>
 Viper contains 3 mathematical operators, which are:
 * `+` - Addition, adds the left and right together
 * `-` - Subtraction, subtracts the right from the left
 * `*` - Multiplication, multiplies the left and right
-
-All of these are binary operators, meaning they require an expression on either side of them.
+These are all binary operators.
 
 Note: There is also a divison operator however this is currently unimplemented.
 
@@ -23,8 +24,7 @@ All of these operations will return a [bool]() type.
 There are 2 memory operators, both of which are unary operators, meaning they only require a single operand. They are:
 * `#` - Address-of, returns the memory address of the variable operand in the form of a pointer
 * `@` - Indirection/Dereference, returns the data pointed to by the operand
-
-Both of these are prefix operators, meaning the operator comes before the operand.
+These are both prefix unary operators.
 
 
 ### <span title="SpecialOps">Special operators</span>
