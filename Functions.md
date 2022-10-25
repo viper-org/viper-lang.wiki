@@ -21,7 +21,10 @@ To call a function, simply type the name of the function followed by a set of pa
 * `MyFunc()`
 * `Square(24)`
 
+The arguments you pass to the function will follow the C Calling Convention of the platform(currently the [Win64](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170#parameter-passing) and System V AMD64 ABI are supported).
+
 The arguments you pass to the function must match the types of the parameters in the function declaration.
+A function call may be an expression or a statement.
 
 ### <span title="ImportFunc">Importing Functions</span>
 Functions can be imported from another file in the project, a library or other external source.
@@ -31,3 +34,7 @@ import void WriteString(int8* str);
 ```
 
 The function can then be called like one defined in the file.
+
+```
+WriteString("Hello");
+```
