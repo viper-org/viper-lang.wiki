@@ -2,7 +2,7 @@
 Viper currently supports only one type of numerical literal - integers. Integers must be typed in base 10(decimal/denary):
 * `2`
 * `55`
-* `0`
+* `0`<br>
 If you require a negative number, use the `-` unary operator before the literal.
 Integer literals will always have a type of [`int64`](https://github.com/viper-org/viper-lang/wiki/Types#integral-types), however the compiler may change this to match the target type, provided that no data is lost.
 
