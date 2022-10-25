@@ -7,6 +7,10 @@
 * [Defining](https://github.com/viper-org/viper-lang/wiki/Functions#defining-functions)<br>
 * [Calling](https://github.com/viper-org/viper-lang/wiki/Functions#calling-functions)<br>
 * [Importing](https://github.com/viper-org/viper-lang/wiki/Functions#importing-functions)<br>
+### Literals
+* [Integer](https://github.com/viper-org/viper-lang/Literals#integer-literals)<br>
+* [Character](https://github.com/viper-org/viper-lang/Literals#character-literals)<br>
+* [String](https://github.com/viper-org/viper-lang/Literals#string-literals)<br>
 ### Variables
 * [Declaring](https://github.com/viper-org/viper-lang/wiki/Variables#declaring-variables)<br>
 * [Referencing](https://github.com/viper-org/viper-lang/wiki/Variables#referencing-variables)<br>
