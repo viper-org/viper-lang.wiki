@@ -30,5 +30,6 @@ import void WriteString(int8* str, int32 size);
 let int32 main() = {
   WriteString("Hello World!\n", 13);
   return 0;
-}```
+}
+```
 The first line imports the [WriteString](https://github.com/viper-org/viper-lang/wiki/Standard-Library#IO) function so it can be used later to print the string `Hello World!` followed by a newline.
