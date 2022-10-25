@@ -1,4 +1,6 @@
-Operators may be either unary or binary. Unary operators only require a single operand and can either be prefix(the operand comes before the operator) or postfix(the operand comes after the operator). Binary operators require two operands on either side of the operator.
+Operators may be either unary or binary. 
+Unary operators only require a single operand and can either be prefix(the operand comes before the operator) or postfix(the operand comes after the operator). 
+Binary operators require two operands on either side of the operator.
 
 ### <span title="MathOps">Mathematical operators</span>
 Viper contains 3 mathematical operators, which are:
