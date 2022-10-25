@@ -8,3 +8,4 @@
 *   [Types](https://github.com/viper-org/viper-lang/wiki/Types)
 *   [Operators](https://github.com/viper-org/viper-lang/wiki/Operators)
 *   [Comments](https://github.com/viper-org/viper-lang/wiki/Comments)
+# [Standard Library](https://github.com/viper-org/viper-lang/wiki/Standard-Library)
