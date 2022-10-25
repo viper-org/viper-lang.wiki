@@ -7,6 +7,10 @@
 * [Defining](https://github.com/viper-org/viper-lang/wiki/Functions#defining-functions)<br>
 * [Calling](https://github.com/viper-org/viper-lang/wiki/Functions#calling-functions)<br>
 * [Importing](https://github.com/viper-org/viper-lang/wiki/Functions#importing-functions)<br>
+### Statements
+* [Return](https://github.com/viper-org/viper-lang/wiki/Statements#return-statements)<br>
+* [Let](https://github.com/viper-org/viper-lang/wiki/Statements#let-statements)<br>
+* [Import](https://github.com/viper-org/viper-lang/wiki/Statements#import-statements)<br>
 ### Literals
 * [Integer](https://github.com/viper-org/viper-lang/Literals#integer-literals)<br>
 * [Character](https://github.com/viper-org/viper-lang/Literals#character-literals)<br>
@@ -14,12 +18,12 @@
 ### Variables
 * [Declaring](https://github.com/viper-org/viper-lang/wiki/Variables#declaring-variables)<br>
 * [Referencing](https://github.com/viper-org/viper-lang/wiki/Variables#referencing-variables)<br>
-### Comments
-* [Single line comment](https://github.com/viper-org/viper-lang/wiki/Comments#single-line-comments)<br>
-* [Multi-line comment](https://github.com/viper-org/viper-lang/wiki/Comments#multi-lineinline-comments)<br>
-* [Inline commment](https://github.com/viper-org/viper-lang/wiki/Comments#multi-lineinline-comments)<br>
 ### Operators
 * [Mathematical](https://github.com/viper-lang/wiki/Operators#mathematical-operators)<br>
 * [Comparison](https://github.com/viper-lang/wiki/Operators#comparison-operators)<br>
 * [Memory](https://github.com/viper-lang/wiki/Operators#memory-operators)<br>
 * [Special](https://github.com/viper-lang/wiki/Operators#special-operators)<br>
+### Comments
+* [Single line comment](https://github.com/viper-org/viper-lang/wiki/Comments#single-line-comments)<br>
+* [Multi-line comment](https://github.com/viper-org/viper-lang/wiki/Comments#multi-lineinline-comments)<br>
+* [Inline commment](https://github.com/viper-org/viper-lang/wiki/Comments#multi-lineinline-comments)<br>
