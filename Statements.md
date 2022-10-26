@@ -14,3 +14,28 @@ The `let` keyword may be used to declare/define a new function or variable. See 
 
 ### <span title="ImportStmts">Import statements</span>
 Import statements are used to bring in a function from another file, library or similar. For more info, see [Importing Functions](https://github.com/viper-org/viper-lang/wiki/Functions#importing-functions)
+
+
+### <span title="WhileStmts">While statements</span>
+While statements are used to execute code repeatedly based on a condition. They can be used to loop over an array or similar.
+The condition must be in parentheses:
+```
+while(myVar != 0) {
+    WriteString("Hello World!\n")
+}
+```
+
+### <span title="IfStmts">If statements</span>
+If statements are used to execute code if a condition is met. Like while loops, the condition must be in parentheses:
+```
+if(myVar == true)
+    WriteString("True");
+```
+ They may also contain an `else` branch which will be executed if the condition is not met:
+```
+if(userAge > 8)
+    WriteString("You are old enough!")
+else
+    WriteString("You are not old enough.")
+```
+If-elses may also be chained.
