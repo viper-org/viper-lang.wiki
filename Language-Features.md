@@ -11,6 +11,8 @@
 * [Return](https://github.com/viper-org/viper-lang/wiki/Statements#return-statements)<br>
 * [Let](https://github.com/viper-org/viper-lang/wiki/Statements#let-statements)<br>
 * [Import](https://github.com/viper-org/viper-lang/wiki/Statements#import-statements)<br>
+* [If](https://github.com/viper-org/viper-lang/wiki/Statements#if-statements)<br>
+* [While](https://github.com/viper-org/viper-lang/wiki/Statements#while-statements)<br>
 ### Literals
 * [Integer](https://github.com/viper-org/viper-lang/Literals#integer-literals)<br>
 * [Character](https://github.com/viper-org/viper-lang/Literals#character-literals)<br>
