@@ -26,9 +26,9 @@ If the build is taking a long time, you can use make's `-j` flag to speed up the
 A simple viper "Hello World" program looks like this:
 
 ```
-import void WriteString(int8* str, int32 size);
+import void WriteString(int8* str);
 let int32 main() = {
-  WriteString("Hello World!\n", 13);
+  WriteString("Hello World!\n");
   return 0;
 }
 ```
