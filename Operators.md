@@ -38,9 +38,9 @@ Viper contains several special operators, which are primarily assignment operato
 * `*=` - Multiplies the left operand by the right then assigns it to the left. Equivalent to `left = left * right`
 * `/=` - Divides the left operand by the right then assigns it to the left. Equivalent to `left = left / right`
 * `.` - Accesses the member on the right of the left hand object. Member may be a class field, method or extension method, or other property of any value:
-* `foo.bar`
-* `foo.method()`
-* `12.toString()`<br>
+    * `foo.bar`
+    * `foo.method()`
+    * `12.toString()`<br>
 If used on a pointer to object, it will be implicitly dereferenced.
 * `new` - Used for calling a constructor of a class: `new String("hello");`
 * `as` - Casts the left operand to the type specified as the right operand: `1 as int8`. Left type must be able to be casted to the wanted type. See [Casting Rules](https://github.com/viper-org/viper-lang/wiki/Types#casting-rules) for more info
