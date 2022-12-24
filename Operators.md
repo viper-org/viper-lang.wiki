@@ -8,8 +8,8 @@ Binary:
 * `+` - Addition, adds the left and right together: `4 + 6`
 * `-` - Subtraction, subtracts the right from the left: `3 - 1`
 * `*` - Multiplication, multiplies the left and right: `7 * 2`
-* `/` - Division, divides the left by the right: `4 / 2`
-Unary;
+* `/` - Division, divides the left by the right: `4 / 2`<br>
+Unary:
 * `-` - Negates the operand, prefix operator: `-6`
 
 
