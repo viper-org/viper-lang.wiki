@@ -1,6 +1,7 @@
 ### <span title="DefiningClasses">Defining Classes</span>
 To define a class, the only required thing to be specified is a name. However, you may add any fields, member functions or constructors that your class requires.
-Example: ```class foo {
+Example: ```
+class foo {
     foo() = {
         this.bar = 0;
     }
@@ -21,7 +22,8 @@ int32 getSize() = {
 ### <span title="Constructors">Constructors</span>
 Constructors are special functions that allow you to create an instance of your class. They can take parameters like any other function, although these are generally used to assign initial values to fields. They also have an implicit `this` variable although unlike member functions it is not a pointer. If a constructor has 0 parameters, it is named a "default constructor".
 Constructors do not require a type to be specified, as the return type is the class itself:
-```myClass(int32 size) = {
+```
+myClass(int32 size) = {
     this.size = size;
 }```
 
