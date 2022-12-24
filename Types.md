@@ -27,6 +27,9 @@ For example:
 Viper also contains a `void` type, which may not be used in a variable declaration, except for a function.<br>
 Values are not allowed to have a `void` type, which means a function with a void return type may not return a value.
 
+### <span title="ClassTypes">Class Types</span>
+For information about classes, see [Classes](https://github.com/viper-org/viper-lang/wiki/classes)
+
 
 ### <span title="TypeCasting">Casting Rules</span>
 If a value is not of the required type, it may be casted so that it can be used as a different type. Not all types may be casted to others.
