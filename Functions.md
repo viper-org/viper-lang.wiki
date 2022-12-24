@@ -15,13 +15,22 @@ let int32 Square(int32 num) = {
     return num * num;
 }
 ```
-Currently, functions may have up to 4 parameters.
+A function may also be an "extension method" meaning it can be called on an object as if the method was a member of the object. To declare an extension method, specify the first parameter like so:
+```
+let int32 negate(this int32) = {
+    return -this;
+}
+```
 ### <span title="CallFunc">Calling Functions</span>
 To call a function, simply type the name of the function followed by a set of parentheses containing any arguments you would like to pass to the function:
 * `MyFunc()`
 * `Square(24)`
 
-The arguments you pass to the function will follow the C Calling Convention of the platform(currently the [Win64](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170#parameter-passing) and System V AMD64 ABI are supported).
+If you wish to call an extension method, use the member access operator like so:
+* `12.negate()`
+* `2.pow(4)`
+
+The arguments you pass to the function will follow the C Calling Convention of the platform.
 
 The arguments you pass to the function must match the types of the parameters in the function declaration.
 A function call may be an expression or a statement.
@@ -32,6 +41,8 @@ You must specify the name, type and any arguments of the function you are import
 ```
 import void WriteString(int8* str);
 ```
+
+To import an extension method, specify the first parameter as `this type`, just like declaring an extension method.
 
 The function can then be called like one defined in the file.
 
