@@ -31,9 +31,10 @@ These are both prefix unary operators.
 
 
 ### <span title="SpecialOps">Special operators</span>
-Viper currently only contains assignment special operators:
+Viper contains several special operators, which are primarily assignment operators:
 * `=` - Assignment, assigns the right operand to the left: `myVar = 12`
 * `+=` - Adds the right operand to the left then assigns it to the left. Equivalent to `left = left + right`
 * `-=` - Subtracts the right operand from the left then assigns it to the left. Equivalent to `left = left - right`
 * `*=` - Multiplies the left operand by the right then assigns it to the left. Equivalent to `left = left * right`
 * `/=` - Divides the left operand by the right then assigns it to the left. Equivalent to `left = left / right`
+* `as` - Casts the left operand to the type specified as the right operand: `1 as int8`. Left type must be able to be casted to the wanted type. See [Type Casting](https://github.com/viper-org/viper-lang/wiki) for more info
