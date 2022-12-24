@@ -37,4 +37,4 @@ Viper contains several special operators, which are primarily assignment operato
 * `-=` - Subtracts the right operand from the left then assigns it to the left. Equivalent to `left = left - right`
 * `*=` - Multiplies the left operand by the right then assigns it to the left. Equivalent to `left = left * right`
 * `/=` - Divides the left operand by the right then assigns it to the left. Equivalent to `left = left / right`
-* `as` - Casts the left operand to the type specified as the right operand: `1 as int8`. Left type must be able to be casted to the wanted type. See [Type Casting](https://github.com/viper-org/viper-lang/wiki) for more info
+* `as` - Casts the left operand to the type specified as the right operand: `1 as int8`. Left type must be able to be casted to the wanted type. See [Casting Rules](https://github.com/viper-org/viper-lang/wiki/Types#casting-rules) for more info
