@@ -19,4 +19,13 @@ Signature: `int32 _StrCmp(int8* left, int8* right)`<br>
 Example usage:
 * `_StrCmp(userInput, "password")`
 * `_StrCmp(input, correctAnswer)`
-* `input.Compare(correctAnswer)`(extension method)
+* `input.Compare(correctAnswer)`(extension method)<br>
+
+#### _StrChr:<br>
+Finds first occurrence of character in a null terminated string. The equivalent extension method is `.Find()`.<br>
+Returns pointer to character if found, null pointer value if not found.<br>
+Signature: `int8* _StrChr(int8* str, int8 char)`<br>
+Example usage:
+* `_StrChr(message, userChar)`
+* `_StrChr(userInput, 'X')`
+* `userInput.Find('X')`
