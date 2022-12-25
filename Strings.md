@@ -1,6 +1,6 @@
 Notes:<br>
 All standard string functions have equivalent extension methods.<br>
-They all expect a null terminated string.
+They all expect a null terminated string.<br>
 
 ### <span title="StringExamination">String Examination</span>
 #### _StrLen:<br>
@@ -28,4 +28,23 @@ Signature: `int8* _StrChr(int8* str, int8 char)`<br>
 Example usage:
 * `_StrChr(message, userChar)`
 * `_StrChr(userInput, 'X')`
-* `userInput.Find('X')`
+* `userInput.Find('X')`(extension method)<br><br>
+
+### <span title="StringManipulation"> String Manipulation</span>
+#### _StrCpy:
+Copies data from one null terminated string to another. Overwrites the destination buffer. If you require string concatenation, see `_StrCat`. The equivalent extension method is `.Copy()`.<br>
+Returns the destination string<br>
+Signature: `int8* _StrCpy(int8* dest, int8* source)`<br>
+Example usage:
+* `_StrCpy(output, "Hello World!")
+* `_StrCpy(message, userInput)`
+* `message.Copy(userInput)`(extension method)'<br>
+
+#### _StrCat:
+Concatenates 2 null terminated C strings, overwriting the null terminator of the destination string. The destination string must be able to fit the source string at the end of it. The equivalent extension method is `.Cat()`.<br>
+Returns the destination string<br>
+Signature: `int8* _StrCat(int8* dest, int8* source)`<br>
+Example usage:
+* `_StrCat(message, userInput)`
+* `_StrCat(myString, "\n\n")`
+* `myString.Cat("\n\n")`(extension method)
