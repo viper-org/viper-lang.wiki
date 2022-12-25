@@ -2,6 +2,7 @@
 A brief guide on how to install the viper compiler<br><br>
 ## Dependencies required
 * Any g++ version with c++17
+* LLVM
 * Make
 
 ## Installing
@@ -26,10 +27,7 @@ If the build is taking a long time, you can use make's `-j` flag to speed up the
 A simple viper "Hello World" program looks like this:
 
 ```
-import void WriteString(int8* str);
-let int32 main() = {
-  WriteString("Hello World!\n");
-  return 0;
+let int32 Main() = {
+  _Print("Hello World!\n");
 }
 ```
-The first line imports the [WriteString](https://github.com/viper-org/viper-lang/wiki/Standard-Library#IO) function so it can be used later to print the string `Hello World!` followed by a newline.
