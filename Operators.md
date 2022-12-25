@@ -30,13 +30,17 @@ There are 2 memory operators, both of which are unary operators, meaning they on
 These are both prefix unary operators.
 
 
-### <span title="SpecialOps">Special operators</span>
-Viper contains several special operators, which are primarily assignment operators:
+### <span title="AssignmentOps">Assignment Operators</span>
+Assignment operators change the value of a variable, member or pointer dereference. Compound assignment operators are assignment operators which modify the existing value.
 * `=` - Assignment, assigns the right operand to the left: `myVar = 12`
 * `+=` - Adds the right operand to the left then assigns it to the left. Equivalent to `left = left + right`
 * `-=` - Subtracts the right operand from the left then assigns it to the left. Equivalent to `left = left - right`
 * `*=` - Multiplies the left operand by the right then assigns it to the left. Equivalent to `left = left * right`
 * `/=` - Divides the left operand by the right then assigns it to the left. Equivalent to `left = left / right`
+
+
+### <span title="SpecialOps">Special operators</span>
+Special operators do not fit in to any other category.
 * `.` - Accesses the member on the right of the left hand object. Member may be a class field, method or extension method, or other property of any value:
     * `foo.bar`
     * `foo.method()`
