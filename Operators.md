@@ -43,7 +43,8 @@ Special operators do not fit in to any other category.
 * `.` - Accesses the member on the right of the left hand object. Member may be a class field, method or extension method, or other property of any value:
     * `foo.bar`
     * `foo.method()`
-    * `12.toString()`<br>
+    * `12.toString()`
+
 If used on a pointer to object, it will be implicitly dereferenced. Precedence - 50
 * `new` - Used for calling a constructor of a class: `new String("hello");`. Precedence - 50
 * `as` - Casts the left operand to the type specified as the right operand: `1 as int8`. Left type must be able to be casted to the wanted type. See [Casting Rules](https://github.com/viper-org/viper-lang/wiki/Types#casting-rules) for more info. Precedence - 45
