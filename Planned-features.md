@@ -27,6 +27,10 @@ match myVariantValue {
     }
 }
 ```
+* Modules<br>
+Organize code into sections<br>
+`System` module for standard library<br>
+Nested standard modules such as `System.IO` or `System.Math`
 * Generics<br>
 Generic classes:
 ```
@@ -37,6 +41,12 @@ class List<type T> {
 Generic functions:
 ```
 let void doSomething<type T>(T a) = {
+
+}
+```
+Generic modules:
+```
+module foo<type T> {
 
 }
 ```
