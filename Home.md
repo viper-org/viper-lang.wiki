@@ -9,7 +9,4 @@ New to Viper? Check out [Getting Started](https://github.com/viper-org/viper-lan
 ## [Features](https://github.com/viper-org/viper-lang/wiki/Language-Features)
 
 
-## [Standard Library](https://github.com/viper-org/viper-lang/wiki/Standard-Library)
-
-
 ## [Planned Features](https://github.com/viper-org/viper-lang/wiki/Planned-Features)
