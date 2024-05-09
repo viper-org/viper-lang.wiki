@@ -18,7 +18,7 @@ Character literals may only contain one character and must be surrounded by sing
 Character literals may also contain escape sequences:
 * `'\n'` - A newline(ASCII code 10)
 * `'\0'` - A null terminator(ASCII code 0)
-* `'\'` - An escaped single quote, in case of need to store a single quote
+* `'\''` - An escaped single quote, in case of need to store a single quote
 * `'\"'` - An escaped double quote, should be only used in string literals as these can be typed in a character literal
 
 
