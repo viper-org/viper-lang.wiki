@@ -6,6 +6,7 @@
 *   [Literals](https://github.com/viper-org/viper-lang/wiki/Literals)
 *   [Variables](https://github.com/viper-org/viper-lang/wiki/Variables)
 *   [Types](https://github.com/viper-org/viper-lang/wiki/Types)
+*   [Structs](https://github.com/viper-org/viper-lang/wiki/Structs)
 *   [Operators](https://github.com/viper-org/viper-lang/wiki/Operators)
 *   [Comments](https://github.com/viper-org/viper-lang/wiki/Comments)
 # [Standard Library](https://github.com/viper-org/viper-lang/wiki/Standard-Library)
