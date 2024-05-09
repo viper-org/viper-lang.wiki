@@ -13,13 +13,13 @@ Filesystem support
 
 ### <span title="CoreFeatures">Core features</span>
 * Floating point types<br>
-`float32` and `float64`
+`f32` and `f64`
 * Variant types and match syntax<br>
-Variant types that can store one of a set of types: `(int8 | string)`<br>
+Variant types that can store one of a set of types: `(i8 | string)`<br>
 Match syntax to switch based on the stored type:<br>
 ```
 match myVariantValue {
-    int8 intValue {
+    i8 intValue {
         doSomething(intValue);
     }
     string strValue {
@@ -27,33 +27,22 @@ match myVariantValue {
     }
 }
 ```
-* Modules<br>
-Organize code into sections<br>
-`System` module for standard library<br>
-Nested standard modules such as `System.IO` or `System.Math`
 * Generics<br>
-Generic classes:
+Generic structs:
 ```
-class List<type T> {
-
+struct List<type T> {
+    ...
 }
 ```
 Generic functions:
 ```
-let void doSomething<type T>(T a) = {
-
-}
-```
-Generic modules:
-```
-module foo<type T> {
-
+func @doSomething<type T>(T a) -> void = {
+    ...
 }
 ```
 
 ### <span title="CompilerFeatures">Compiler features</span>
 * Proper semantic analysis
 * Better typechecking
-* Moving away from LLVM to custom IR and codegen
 * Project manager
 * Package manager and package database
