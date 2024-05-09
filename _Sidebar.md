@@ -9,8 +9,3 @@
 *   [Structs](https://github.com/viper-org/viper-lang/wiki/Structs)
 *   [Operators](https://github.com/viper-org/viper-lang/wiki/Operators)
 *   [Comments](https://github.com/viper-org/viper-lang/wiki/Comments)
-# [Standard Library](https://github.com/viper-org/viper-lang/wiki/Standard-Library)
-*   [I/O](https://github.com/viper-org/viper-lang/wiki/IO)
-*   [Program Control](https://github.com/viper-org/viper-lang/wiki/Program-Control)
-*   [Memory](https://github.com/viper-org/viper-lang/wiki/Memory)
-*   [Strings](https://github.com/viper-org/viper-lang/wiki/Strings)
