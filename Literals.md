@@ -4,11 +4,11 @@ Viper currently supports only one type of numerical literal - integers. Integers
 * `55`
 * `0`<br>
 If you require a negative number, use the `-` unary operator before the literal.
-Integer literals will always have a type of [`int64`](https://github.com/viper-org/viper-lang/wiki/Types#integral-types), however the compiler may change this to match the target type, provided that no data is lost.
+Integer literals will always have a type of [`i32`](https://github.com/viper-org/viper-lang/wiki/Types#integral-types), however the compiler may change this to match the target type.
 
 
 ### <span title="CharLiterals">Character literals</span>
-You may use a character literal instead of an integer for readability and simplicity. Unlike integer literals, character literals have a type of [`int8`](https://github.com/viper-org/viper-lang/wiki/Types#integral-types).
+You may use a character literal instead of an integer for readability and simplicity. Unlike integer literals, character literals have a type of [`i8`](https://github.com/viper-org/viper-lang/wiki/Types#integral-types).
 Character literals may only contain one character and must be surrounded by single quotes(`'`):
 * `'H'`
 * `' '`
@@ -28,4 +28,4 @@ String literals contain text/a sequence of characters. Like all other literals, 
 * `"123"`
 * `"@!"`
 
-String literals may contain the same escape sequences as character literals. They always have a type of [`int8*`](https://github.com/viper-org/viper-lang/wiki/Types#pointer-types)
+String literals may contain the same escape sequences as character literals. They always have a type of [`i8*`](https://github.com/viper-org/viper-lang/wiki/Types#pointer-types)
