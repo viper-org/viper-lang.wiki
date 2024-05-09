@@ -9,19 +9,15 @@ return 0;
 ```
 
 ### <span title="LetStmts">Let statements</span>
-The `let` keyword may be used to declare/define a new function or variable. See [Defining Functions](https://github.com/viper-org/viper-lang/wiki/Functions#defining-functions) and [Declaring Variables](https://github.com/viper-org/viper-lang/wiki/Variables#declaring-variables) for more info.
-
-
-### <span title="ImportStmts">Import statements</span>
-Import statements are used to bring in a function from another file, library or similar. For more info, see [Importing Functions](https://github.com/viper-org/viper-lang/wiki/Functions#importing-functions)
+The `let` keyword may be used to declare/define a new function or variable. See [Declaring Variables](https://github.com/viper-org/viper-lang/wiki/Variables#declaring-variables) for more info.
 
 
 ### <span title="WhileStmts">While statements</span>
-While statements are used to execute code repeatedly based on a condition. They can be used to loop over an array or similar.
+While statements are used to execute code repeatedly while a condition is true. They can be used to loop over an array or similar.
 The condition must be in parentheses:
 ```
 while(myVar != 0) {
-    WriteString("Hello World!\n")
+    print("Hello World!\n")
 }
 ```
 
@@ -29,13 +25,20 @@ while(myVar != 0) {
 If statements are used to execute code if a condition is met. Like while loops, the condition must be in parentheses:
 ```
 if(myVar == true)
-    WriteString("True");
+    print("True");
 ```
  They may also contain an `else` branch which will be executed if the condition is not met:
 ```
 if(userAge > 8)
-    WriteString("You are old enough!")
+    print("You are old enough!")
 else
-    WriteString("You are not old enough.")
+    print("You are not old enough.")
 ```
 If-elses may also be chained.
+
+### <span title="ForStmts">For statements</span>
+For statements are used to iterate over a set of values. They contain an init statement, a condition which the loop will check before iteration, and an iteration expression which is executed after each iteration. All three of these statements must be in parentheses:
+```
+for (let i: i32 = 0; i < 10; i += 1)
+    print(messages[i]);
+```
