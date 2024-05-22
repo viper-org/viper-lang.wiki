@@ -1,9 +1,16 @@
 ### <span title="IntegralTypes">Integral Types</span>
-Viper currently contains 4 integral types:
+Viper currently contains 8 integral types:
   * `i8`
   * `i16`
   * `i32`
   * `i64`
+  * `u8`
+  * `u16`
+  * `u32`
+  * `u64`
+
+Integral types beginning with an `i` are signed, and those beginning with a `u` are unsigned.
+
 These types may be explicitly converted from one to another, for example:
 ```
 let x: i8 small = 4;
