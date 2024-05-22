@@ -6,8 +6,8 @@ Viper currently contains 4 integral types:
   * `i64`
 These types may be explicitly converted from one to another, for example:
 ```
-let i8 small = 4;
-let i32 large = (i32)small;
+let x: i8 small = 4;
+let y: i32 large = (i32)small;
 ```
 For more info, see the casting section below.
 
