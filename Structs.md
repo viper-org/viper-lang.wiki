@@ -4,7 +4,7 @@ Example:
 ```
 struct Test {
     bar: i32;
-    func @getBar() -> i32;
+    func @getBar() -> i32 = this-> bar;
 }
 ```
 
