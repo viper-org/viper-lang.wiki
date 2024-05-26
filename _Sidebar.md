@@ -2,6 +2,7 @@
 # [Getting Started](https://github.com/viper-org/viper-lang/wiki/Getting-Started)
 # [Features](https://github.com/viper-org/viper-lang/wiki/Language-Features)
 *   [Functions](https://github.com/viper-org/viper-lang/wiki/Functions)
+*   [Modules](https://github.com/viper-org/viper-lang/wiki/Modules)
 *   [Statements](https://github.com/viper-org/viper-lang/wiki/Statements)
 *   [Literals](https://github.com/viper-org/viper-lang/wiki/Literals)
 *   [Variables](https://github.com/viper-org/viper-lang/wiki/Variables)
