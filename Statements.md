@@ -63,6 +63,8 @@ switch (something) {
         print("Number is neither one nor two");
         break;
 }
+```
+
 Notes:
 * Each case must end with a `break` statement, otherwise execution will fall through to the next case
 * Cases may not be duplicate, there can only be one `case` for each condition, including `default`
