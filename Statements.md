@@ -42,3 +42,28 @@ For statements are used to iterate over a set of values. They contain an init st
 for (let i: i32 = 0; i < 10; i += 1)
     print(messages[i]);
 ```
+
+### <span title="BreakStmts">Break Statement</span>
+The `break` statement is used to exit the currently active loop or switch statement. It exits the loop/switch statement to the default exit point, i.e. the location in the program which is executed immediately after the loop/switch exits.
+
+### <span title="ContinueStmts">Continue statement</span>
+The `continue` statement is used to skip the remaining execution of the current iteration of a loop. It effectively ends the iteration early and jumps to the condition of the loop.
+
+### <span title="SwitchStmts">Switch Statements</span>
+Switch statements are used to select a specific block of code to execute based on several possible conditions. It is used as an alternative to chains of if-else blocks. Currently only integral and enum types may be used as the condition of a switch statement, however in future struct types will be able to provide custom comparators to a switch statement. The condition must be in parentheses, and each case must be declared using the `case` or `default` keywords:
+```
+switch (something) {
+    case 1:
+        print("Number is one");
+        break;
+    case 2:
+        print("Number is two");
+        break;
+    default:
+        print("Number is neither one nor two");
+        break;
+}
+Notes:
+* Each case must end with a `break` statement, otherwise execution will fall through to the next case
+* Cases may not be duplicate, there can only be one `case` for each condition, including `default`
+* Variables may not be declared inside the case body unless they are declared within a compound statement inside of the case body
