@@ -1,5 +1,3 @@
-# Compiler Design
-
 ## Overview
 
 The viper compiler is a multi-pass compiler, compiling to vipIR code that is then used to generate the object code by the vipIR library. An overview of the design is shown in the flowchart below.
